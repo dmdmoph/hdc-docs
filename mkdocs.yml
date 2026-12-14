@@ -11,8 +11,8 @@ theme:
   
   features:
     - navigation.tabs          # เมนูหลักด้านบน (เหมือนเว็บ HDC)
-    - navigation.sections      # แบ่งกลุ่มเมนูย่อยใน Sidebar
-    - navigation.expand        # ให้เมนูย่อยกางออกโดยอัตโนมัติ
+  #  - navigation.sections      # แบ่งกลุ่มเมนูย่อยใน Sidebar
+  #  - navigation.expand        # ให้เมนูย่อยกางออกโดยอัตโนมัติ
     - navigation.top           # ปุ่ม Back to top เมื่อเลื่อนลงล่าง
     - navigation.tracking      # ไฮไลต์เมนูตามหน้าที่กำลังอ่าน
     - search.suggest           # ระบบค้นหาแบบแนะนำคำ
@@ -51,6 +51,11 @@ nav:
       - DATA CORRECT:
         - การส่งแฟ้ม DATA_CORRECT: manual/data-correct.md
         - Data Correct Tool v1.0.0.030769: assets/pdf/datacorrect_v1.pdf
+      - สำหรับผู้ปฏิบัติงานในเขตเรือนจำ:
+        - Timeline การพัฒนาและเปิดให้บริการ: manual/hdc-prison-timeline.md
+        - ภาพรวมการเข้าสู่ระบบด้วยวิธีพิเศษ: manual/overview-hdc-prison.md
+        - การขอสิทธิ์เข้าใช้งานด้วยวิธีเฉพาะ: manual/hdc-prison-qrequest-right.md
+        - การเข้าใช้งานระบบด้วยวิธีเฉพาะ: manual/hdc-prison-login.md
   - สำหรับแอดมิน สสจ.:
       - การขึ้นทะเบียนผู้ดูแลระบบ (Admin HDC สสจ.): admin/admin-heidi.md
       - การอนุมัติสิทธิ์ผู้ใช้งาน: admin/admin.md
