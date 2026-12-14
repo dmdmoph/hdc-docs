@@ -1,4 +1,4 @@
-# คู่มือการขอเข้าใช้ระบบ HiPPO
+# คู่มือการขอเข้าใช้ระบบ HiPPO { style="color: var(--md-primary-fg-color);" }
 
 **Health Information Process and Performance Optimization**  
 ระบบประมวลผลและเพิ่มประสิทธิภาพข้อมูลสุขภาพระดับภูมิภาค สำหรับหน่วยงานในสังกัดกระทรวงสาธารณสุข

@@ -1,4 +1,4 @@
-# ระบบคลังข้อมูลด้านการแพทย์และสุขภาพ Health Data Center (HDC)
+# ระบบคลังข้อมูลด้านการแพทย์และสุขภาพ Health Data Center (HDC) { style="color: var(--md-primary-fg-color);" }
 
 !!! info "มีคู่มือสำหรับ 2 ระดับ"
     1. **หน่วยบริการ** สามารถดูได้ที่เมนู [**"คู่มือการใช้งาน"**](/hdc-docs/manual/user/)

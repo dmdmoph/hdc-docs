@@ -1,3 +1,5 @@
+#ติดต่อเรา { style="color: var(--md-primary-fg-color);" }
+
 !!! warning "สำหรับหน่วยบริการ"
 
     * สามารถติดต่อ **Admin HDC จังหวัดของท่าน**
